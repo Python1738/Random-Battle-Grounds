@@ -1,0 +1,185 @@
+# RANDOM BATTLE GROUNDS
+## PROPRIETARY GAME LICENSE
+**Version 1.1 — December 23, 2026**
+
+Copyright © 2026 Random Battle Grounds Contributors. All rights reserved.
+
+Official distribution accounts:
+- GitHub: Python1738
+- itch.io: CucumberMan33
+
+---
+
+### 1. OWNERSHIP AND COPYRIGHT
+
+Random Battle Grounds ("the Game") is proprietary software.
+
+The Game includes, but is not limited to:
+
+- Compiled executable files.
+- Original source code and programming.
+- Original artwork, sprites, textures, and images.
+- Game assets and visual designs.
+- Game documentation and branding.
+- Original music and audio, when included.
+- Other original materials created for the project.
+
+These materials are owned by their respective copyright holders among the original developers and contributors.
+
+The project is maintained through the official accounts listed above.
+
+Contributors retain their respective ownership rights unless a separate written agreement establishes otherwise.
+
+### 2. OFFICIAL DISTRIBUTION AND PERMITTED USE
+
+You are explicitly permitted to:
+
+- Download the Game from the official GitHub repository maintained by Python1738.
+- Download the Game from the official itch.io page maintained by CucumberMan33.
+- Install and play the Game for personal use.
+- Keep personal backup copies of legitimately downloaded versions.
+- Share links to official download pages.
+- Create gameplay videos, streams, screenshots, reviews, and other promotional content.
+
+Downloading the Game does not transfer ownership of its intellectual property.
+
+No additional permission is required for ordinary personal gameplay or the content creation described in Section 6.
+
+### 3. REVERSE ENGINEERING AND EXECUTABLE PROTECTION
+
+To the maximum extent permitted by applicable law, you may not:
+
+- Decompile or disassemble the Game's executable.
+- Reverse engineer its compiled implementation.
+- Attempt to reconstruct or extract its original source code.
+- Extract proprietary programming logic for reuse.
+- Circumvent technical protections or access restrictions.
+
+This section does not restrict activities that applicable law expressly permits and that cannot legally be prohibited.
+
+### 4. REDISTRIBUTION AND REHOSTING
+
+You may not independently distribute, mirror, rehost, sell, sublicense, or publish copies of the Game without written permission from the relevant copyright holders.
+
+This includes:
+
+- Uploading the Game to unofficial download websites.
+- Reuploading the original ZIP archive.
+- Distributing modified or unmodified copies.
+- Repackaging the Game for independent distribution.
+- Hosting the Game on alternative distribution platforms.
+- Including the Game in another software package.
+
+**Exception:** Sharing links to the official GitHub and itch.io download pages is explicitly encouraged.
+
+The permissions and technical functionality provided by GitHub and itch.io remain subject to their respective platform terms.
+
+### 5. ASSET PROTECTION
+
+All original assets created for Random Battle Grounds are protected intellectual property.
+
+Without written permission, you may not:
+
+- Extract sprites, textures, or artwork for reuse.
+- Copy or republish original game assets.
+- Reuse original visual designs in another project.
+- Extract and reuse original audio or music.
+- Sell or sublicense extracted assets.
+- Distribute modified versions of original assets.
+- Claim ownership of assets belonging to the contributors.
+
+Modifying, recoloring, resizing, or converting an asset does not automatically grant permission to reuse it.
+
+Third-party assets remain subject to their respective licenses.
+
+### 6. PUBLIC DISPLAY AND CONTENT CREATION
+
+The developers encourage positive coverage, publicity, and community engagement surrounding Random Battle Grounds.
+
+You are explicitly permitted to:
+
+- Publish gameplay videos.
+- Stream gameplay.
+- Upload screenshots and recordings.
+- Write reviews and articles.
+- Showcase gameplay on social media.
+- Create promotional or commentary content.
+- Recommend the Game to others.
+
+These activities do not require individual written permission.
+
+You may display the Game as part of your own gameplay or commentary content.
+
+However, you may not independently organize commercial exhibitions, public installations, or events presenting the Game as an independently licensed product without written permission.
+
+You must not falsely imply official sponsorship or endorsement.
+
+Nothing in this section restricts criticism, commentary, or other uses protected by applicable law.
+
+### 7. MODIFICATIONS AND DERIVATIVE WORKS
+
+You may not publish or distribute modified versions of the Game or derivative works incorporating its proprietary code or assets without written permission.
+
+Private experimentation does not grant permission to publicly distribute modifications.
+
+### 8. COMMERCIAL USE
+
+Without written authorization, you may not:
+
+- Sell unauthorized copies of the Game.
+- Sell extracted game assets.
+- Commercially redistribute the Game.
+- Incorporate proprietary assets into another commercial product.
+- Claim the Game as your own commercial creation.
+
+Separate commercial licensing agreements may be arranged with the relevant copyright holders.
+
+### 9. TERMINATION
+
+Permissions granted by this license may terminate if its conditions are violated.
+
+Upon termination, unauthorized activities must cease, subject to applicable law.
+
+### 10. THIRD-PARTY SOFTWARE AND MATERIALS
+
+Random Battle Grounds uses or may use third-party development tools, software libraries, and services.
+
+These include:
+
+- Python.
+- Pygame Community Edition (Pygame CE).
+- Nuitka.
+- Other applicable runtime dependencies.
+
+Development tools such as Visual Studio Code and Pixilart are not automatically components of the distributed Game.
+
+Third-party software and materials are NOT owned by the Random Battle Grounds development team.
+
+Their respective licenses, copyright notices, and redistribution requirements remain applicable.
+
+Nothing in this license overrides or restricts third-party licensing rights.
+
+Refer to THIRD-PARTY-NOTICES.txt for applicable third-party licensing information.
+
+### 11. DISCLAIMER
+
+The Game is provided "AS IS", without warranties of any kind, to the maximum extent permitted by applicable law.
+
+The developers are not responsible for damages arising from the use or inability to use the Game, to the extent permitted by applicable law.
+
+### 12. FINAL TERMS
+
+This license governs original proprietary materials belonging to the Random Battle Grounds contributors.
+
+If a provision is found unenforceable, the remaining provisions continue to apply to the extent permitted by law.
+
+For additional permissions, contact the project maintainers through their official GitHub or itch.io accounts.
+
+---
+
+**RANDOM BATTLE GROUNDS DEVELOPMENT TEAM**
+
+GitHub: Python1738  
+itch.io: CucumberMan33
+
+**ALL RIGHTS RESERVED.**

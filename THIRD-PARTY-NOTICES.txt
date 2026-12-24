@@ -1,0 +1,58 @@
+# Random Battle Grounds — Third-Party Notices
+
+Random Battle Grounds uses third-party software to provide some of its functionality.
+
+The software listed below is developed and maintained by its respective authors and organizations. These components are not owned by the Random Battle Grounds Development Team.
+
+## 1. Pygame Community Edition (Pygame CE)
+
+- Project: Pygame Community Edition
+- Website: https://github.com/pygame-community/pygame-ce
+- License: GNU Lesser General Public License v2.1 or later (LGPL-2.1-or-later)
+- Purpose: Provides game functionality, including graphics, input handling, and other multimedia features.
+
+Pygame CE is distributed under its own license. Its license and applicable dependency notices remain in effect.
+
+## 2. Nuitka
+
+- Project: Nuitka
+- Website: https://nuitka.net/
+- License: GNU Affero General Public License v3 (AGPLv3), with the Nuitka Runtime Library Exception.
+- Purpose: Compiles the Python game into an executable.
+
+The Nuitka Runtime Library Exception provides additional permissions for distributing qualifying compiled applications. The exception's conditions apply.
+
+## 3. Python
+
+- Project: Python
+- Website: https://www.python.org/
+- License: Python Software Foundation License (PSF License)
+- Purpose: Programming language and runtime used to develop and run the game.
+
+Applicable Python runtime components retain their respective licenses.
+
+## 4. Additional Dependencies
+
+Pygame CE and Python may use additional third-party libraries.
+
+Any such libraries included in the distributed game retain their respective copyrights and license terms. Their applicable notices and license texts must be included where required.
+
+## 5. Original Game Content
+
+The following content was created by the Random Battle Grounds Development Team or its contributors:
+
+- Original game code.
+- Original artwork and maps.
+- Original game designs and other creative assets.
+
+These original contributions are covered by the project's LICENSE.txt, subject to the rights of their respective contributors.
+
+## 6. License Priority
+
+Nothing in the Random Battle Grounds LICENSE.txt overrides the licenses or permissions applicable to third-party software.
+
+Where a third-party license grants users rights that differ from the restrictions in the project's license, the applicable third-party license governs those components.
+
+## 7. Disclaimer
+
+Third-party software is provided under the terms of its respective license. Random Battle Grounds is not affiliated with or endorsed by the developers of these third-party projects.
